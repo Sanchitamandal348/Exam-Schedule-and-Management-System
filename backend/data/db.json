@@ -1,0 +1,327 @@
+{
+  "users": [
+    {
+      "id": 12,
+      "username": "admin",
+      "email": "admin@university.edu",
+      "password_hash": "$2b$10$XW4GqoZyU6JlaRUl4/An6uUmbofxmlsxeYJ6tmvzErh/OOnhGDjYO",
+      "role": "admin",
+      "student_id": null,
+      "created_at": "2026-07-14T19:59:00.305Z",
+      "updated_at": "2026-07-14T19:59:00.305Z"
+    },
+    {
+      "email": "sanchita@student.edu",
+      "password_hash": "$2b$10$csj.z.K07Mn.ZvFy/t5gkOJViIivkTA7hfSTDNMiGLpHCJKPaS/vu",
+      "role": "student",
+      "student_id": "STU0001",
+      "id": 13,
+      "created_at": "2026-07-15T10:11:23.452Z",
+      "updated_at": "2026-07-15T10:11:23.452Z"
+    },
+    {
+      "email": "sumita@student.edu",
+      "password_hash": "$2b$10$qMpV/FJHvV5Z/9qwCxRS0uWPg31tmHrBxRB7vBy3CmgWkiPC5Xd2O",
+      "role": "student",
+      "student_id": "STU0002",
+      "id": 14,
+      "created_at": "2026-07-15T10:12:43.446Z",
+      "updated_at": "2026-07-15T10:12:43.446Z"
+    },
+    {
+      "email": "binay@student.edu",
+      "password_hash": "$2b$10$Ys8hHfnybzvcyu2V6dDHB.R7vxOpryx9iur3o6s.3KO8BXsoOlcgS",
+      "role": "student",
+      "student_id": "STU0003",
+      "id": 15,
+      "created_at": "2026-07-15T10:14:10.931Z",
+      "updated_at": "2026-07-15T10:14:10.931Z"
+    },
+    {
+      "email": "snigdha@student.edu",
+      "password_hash": "$2b$10$2rN.vowMuewtPDXw5dJVFuou3Z2/R5OzRT9vqqwY8zeOLjpP.DQ76",
+      "role": "student",
+      "student_id": "STU0004",
+      "id": 16,
+      "created_at": "2026-07-15T10:16:06.440Z",
+      "updated_at": "2026-07-15T10:16:06.440Z"
+    },
+    {
+      "email": "suman@student.edu",
+      "password_hash": "$2b$10$Eiw3p8SActd0gZijA2EM/egcmpwrb40IJoSd86NCy74s3JJ5WXUj.",
+      "role": "student",
+      "student_id": "STU0005",
+      "id": 17,
+      "created_at": "2026-07-15T10:18:01.667Z",
+      "updated_at": "2026-07-15T10:18:01.667Z"
+    },
+    {
+      "email": "simul@student.edu",
+      "password_hash": "$2b$10$YNVI89qc6tNoKMYkkGhEReYRA1oEdjlR2DZAU3zos5MdFP83SdGFW",
+      "role": "student",
+      "student_id": "STU0006",
+      "id": 18,
+      "created_at": "2026-07-15T10:55:15.555Z",
+      "updated_at": "2026-07-15T10:55:15.555Z"
+    },
+    {
+      "email": "tarun@student.edu",
+      "password_hash": "$2b$10$i1Ya8HuaA8DobTP7H8NL1OsN//kYRmTEV0ug56HDJb81ozRim2CNq",
+      "role": "student",
+      "student_id": "STU0007",
+      "id": 19,
+      "created_at": "2026-07-15T11:02:08.270Z",
+      "updated_at": "2026-07-15T11:02:08.270Z"
+    }
+  ],
+  "students": [
+    {
+      "id": "STU0001",
+      "roll_number": "12412869",
+      "name": "SANCHITA MANDAL",
+      "department": "Computer Science",
+      "semester": "1",
+      "section": "A",
+      "email": "sanchita@student.edu",
+      "phone": "7076266464",
+      "created_at": "2026-07-15T10:11:23.446Z",
+      "updated_at": "2026-07-15T10:11:23.446Z"
+    },
+    {
+      "id": "STU0002",
+      "roll_number": "12312869",
+      "name": "Sumita Mitra",
+      "department": "Mathematics",
+      "semester": "5",
+      "section": "A",
+      "email": "sumita@student.edu",
+      "phone": "8101560438",
+      "created_at": "2026-07-15T10:12:43.444Z",
+      "updated_at": "2026-07-15T10:12:43.444Z"
+    },
+    {
+      "id": "STU0003",
+      "roll_number": "12312046",
+      "name": "Binay Ghosh",
+      "department": "Computer Science",
+      "semester": "3",
+      "section": "A",
+      "email": "binay@student.edu",
+      "phone": "7027396293",
+      "created_at": "2026-07-15T10:14:10.927Z",
+      "updated_at": "2026-07-15T10:14:10.927Z"
+    },
+    {
+      "id": "STU0004",
+      "roll_number": "12518296",
+      "name": "Snigdha Roy",
+      "department": "Computer Science",
+      "semester": "3",
+      "section": "A",
+      "email": "snigdha@student.edu",
+      "phone": "9328401847",
+      "created_at": "2026-07-15T10:16:06.439Z",
+      "updated_at": "2026-07-15T10:16:06.439Z"
+    },
+    {
+      "id": "STU0005",
+      "roll_number": "12512986",
+      "name": "Suman Sinha",
+      "department": "Computer Science",
+      "semester": "3",
+      "section": "A",
+      "email": "suman@student.edu",
+      "phone": "9357291883",
+      "created_at": "2026-07-15T10:18:01.666Z",
+      "updated_at": "2026-07-15T10:18:01.666Z"
+    },
+    {
+      "id": "STU0006",
+      "roll_number": "12412367",
+      "name": "Simul Roy",
+      "department": "Electrical Eng",
+      "semester": "7",
+      "section": "A",
+      "email": "simul@student.edu",
+      "phone": "8395623956",
+      "created_at": "2026-07-15T10:55:15.553Z",
+      "updated_at": "2026-07-15T10:55:15.553Z"
+    },
+    {
+      "id": "STU0007",
+      "roll_number": "12412947",
+      "name": "Tarun Sen",
+      "department": "Computer Science",
+      "semester": "5",
+      "section": "A",
+      "email": "tarun@student.edu",
+      "phone": "8126385964",
+      "created_at": "2026-07-15T11:02:08.267Z",
+      "updated_at": "2026-07-15T11:02:08.268Z"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "FAC0001",
+      "name": "Dr. Ananya Sharma",
+      "department": "Computer Science",
+      "designation": "Professor",
+      "email": "anaya@faculty.uni",
+      "phone": "9234569259",
+      "available_days": "Mon,Tue,Wed,Thu,Fri",
+      "created_at": "2026-07-15T10:24:42.883Z",
+      "updated_at": "2026-07-15T10:24:42.883Z"
+    },
+    {
+      "id": "FAC0002",
+      "name": "Dr. Rajesh Kumar",
+      "department": "Physics",
+      "designation": "Associate Professor",
+      "email": "rajesh@faculty.uni",
+      "phone": "8386369647",
+      "available_days": "Mon,Tue,Wed,Fri,Sat",
+      "created_at": "2026-07-15T10:25:38.808Z",
+      "updated_at": "2026-07-15T10:25:38.808Z"
+    },
+    {
+      "id": "FAC0003",
+      "name": "Dr. Subham Ghosh",
+      "department": "Mechanical Eng",
+      "designation": "Lecturer",
+      "email": "subham@faculty.uni",
+      "phone": "7628405827",
+      "available_days": "Mon,Tue,Wed,Thu,Fri",
+      "created_at": "2026-07-15T10:56:51.913Z",
+      "updated_at": "2026-07-15T10:56:51.914Z"
+    },
+    {
+      "id": "FAC0004",
+      "name": "Dr. shritama Banerjee",
+      "department": "Chemistry",
+      "designation": "Assistant Professor",
+      "email": "shritama@faculty.uni",
+      "phone": "9625963752",
+      "available_days": "Mon,Wed,Thu,Fri,Sat",
+      "created_at": "2026-07-15T11:03:06.239Z",
+      "updated_at": "2026-07-15T11:03:06.239Z"
+    }
+  ],
+  "subjects": [
+    {
+      "code": "CSE 101",
+      "name": "C Programming ",
+      "department": "Computer Science",
+      "semester": "2",
+      "credits": 3,
+      "duration_mins": 180,
+      "assigned_faculty_id": "FAC0001",
+      "created_at": "2026-07-15T10:26:44.949Z",
+      "updated_at": "2026-07-15T10:26:44.949Z"
+    },
+    {
+      "code": "CHE 320",
+      "name": "Organic Chemistry",
+      "department": "Chemistry",
+      "semester": "1",
+      "credits": 4,
+      "duration_mins": 180,
+      "assigned_faculty_id": null,
+      "created_at": "2026-07-15T10:27:35.905Z",
+      "updated_at": "2026-07-15T10:27:35.905Z"
+    },
+    {
+      "code": "PHY 182",
+      "name": "Thermodynamics ",
+      "department": "Physics",
+      "semester": "1",
+      "credits": 4,
+      "duration_mins": 180,
+      "assigned_faculty_id": "FAC0002",
+      "created_at": "2026-07-15T10:29:15.309Z",
+      "updated_at": "2026-07-15T10:29:15.309Z"
+    },
+    {
+      "code": "CSE 320",
+      "name": "Python Programming ",
+      "department": "Computer Science",
+      "semester": "1",
+      "credits": 3,
+      "duration_mins": 180,
+      "assigned_faculty_id": "FAC0001",
+      "created_at": "2026-07-15T10:29:46.795Z",
+      "updated_at": "2026-07-15T10:29:46.795Z"
+    },
+    {
+      "code": "CSE 401",
+      "name": "Data Structure and Algorithm",
+      "department": "Computer Science",
+      "semester": "1",
+      "credits": 3,
+      "duration_mins": 180,
+      "assigned_faculty_id": null,
+      "created_at": "2026-07-15T10:57:28.762Z",
+      "updated_at": "2026-07-15T10:57:28.762Z"
+    }
+  ],
+  "halls": [
+    {
+      "number": "H204",
+      "capacity": 30,
+      "floor": 2,
+      "is_available": true,
+      "facilities": "CCTV, Projector",
+      "created_at": "2026-07-15T10:30:47.643Z",
+      "updated_at": "2026-07-15T10:30:47.643Z"
+    },
+    {
+      "number": "H412",
+      "capacity": 700,
+      "floor": 4,
+      "is_available": true,
+      "facilities": "CCTV, Projector",
+      "created_at": "2026-07-15T10:31:10.256Z",
+      "updated_at": "2026-07-15T10:31:10.256Z"
+    },
+    {
+      "number": "H509",
+      "capacity": 65,
+      "floor": 5,
+      "is_available": true,
+      "facilities": "CCTV, Projector",
+      "created_at": "2026-07-15T10:31:30.930Z",
+      "updated_at": "2026-07-15T10:31:30.930Z"
+    },
+    {
+      "number": "H605",
+      "capacity": 365,
+      "floor": 6,
+      "is_available": true,
+      "facilities": "CCTV, Projector",
+      "created_at": "2026-07-15T10:31:48.624Z",
+      "updated_at": "2026-07-15T10:31:48.624Z"
+    },
+    {
+      "number": "H815",
+      "capacity": 485,
+      "floor": 8,
+      "is_available": true,
+      "facilities": "CCTV, Projector",
+      "created_at": "2026-07-15T10:32:10.259Z",
+      "updated_at": "2026-07-15T10:32:10.259Z"
+    }
+  ],
+  "exams": [],
+  "seat_arrangements": [],
+  "notifications": [
+    {
+      "id": "N471152",
+      "type": "SYSTEM",
+      "message": "System reset performed. All schedules, students, and faculty cleared.",
+      "timestamp": "2026-07-14T20:04:31.152Z",
+      "is_read": false,
+      "created_at": "2026-07-14T20:04:31.152Z",
+      "updated_at": "2026-07-14T20:04:31.152Z"
+    }
+  ],
+  "settings": []
+}
